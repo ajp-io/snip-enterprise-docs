@@ -1,0 +1,10 @@
+branding:
+  title: "Snip Enterprise"
+  overview: "Self-hosted URL shortener with click analytics"
+  logo: "assets/logo.svg"
+  favicon: "assets/favicon.svg"
+  primaryColor: "#0066cc"
+  secondaryColor: "#00b366"
+  linkColor: "#0066cc"
+  background: minimal
+  contact: "support@alexparker.info"

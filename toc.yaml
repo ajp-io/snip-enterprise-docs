@@ -1,0 +1,37 @@
+navigation:
+  - title: Getting Started
+    icon: rocket
+    page: pages/overview.md
+
+  - title: Installation
+    icon: download
+    items:
+      - title: Helm
+        page: pages/install-helm.md
+        visible_when:
+          entitlements:
+            - isHelmInstallEnabled
+      - title: Embedded Cluster
+        page: pages/install-ec.md
+        visible_when:
+          entitlements:
+            - isEmbeddedClusterDownloadEnabled
+
+  - title: Infrastructure
+    icon: database
+    items:
+      - title: Terraform Module
+        terraform_module: github.com/ajp-io/snip-terraform//snip?ref=main
+        visible_when:
+          entitlements:
+            - isTerraformEnabled
+
+  - title: Reference
+    icon: book
+    items:
+      - title: Helm Chart Reference
+        helm_chart:
+          name: snip
+
+overrides:
+  home: pages/overview.md
